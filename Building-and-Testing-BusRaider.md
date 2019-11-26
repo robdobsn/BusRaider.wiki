@@ -1,6 +1,10 @@
-# Build Videos
+## Build Videos
 * [BusRaider 2.01 Build Video](https://www.youtube.com/watch?v=cv958j9iXyg)
 * [BusRaider 1.7 Build Video](https://www.youtube.com/watch?v=akkhFuqRgis)
 * [BusRaider 1.6 Build Video - part 1 of 12](https://www.youtube.com/watch?v=CyE8oFtVzxQ&t=33s)
-# Build Notes
+## Build Notes
 [BusRaider 2.01 Build Notes](https://github.com/robdobsn/PiBusRaider/wiki/BusRaider-2.01-Build-Notes)  
+## Post-Build Inspection
+[Post Build Inspection](https://github.com/robdobsn/PiBusRaider/wiki/BusRaider-Post-Build-Inspection)
+## Testing Steps
+1. [Testing the Pi Stand-Alone]()
