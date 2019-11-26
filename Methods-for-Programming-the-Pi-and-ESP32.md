@@ -1,0 +1,6 @@
+* Programming the Pi SD Card (recommended)
+* Programming the ESP32 using the Over-the-Air (OTA) method (recommended)
+Other techniques for programming the Pi and ESP32 include:
+* Programming the Pi using the Over-the-Air (OTA) method
+* Programming the Pi using PlatformIO in Visual Studio Code
+* Programming the ESP32 using PlatformIO in Visual Studio Code
