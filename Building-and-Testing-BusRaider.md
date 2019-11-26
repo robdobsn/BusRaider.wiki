@@ -7,4 +7,4 @@
 ## Post-Build Inspection
 [Post Build Inspection](https://github.com/robdobsn/PiBusRaider/wiki/BusRaider-Post-Build-Inspection)
 ## Testing Steps
-1. [Testing the Pi Stand-Alone]()
+1. [Testing the Pi Stand-Alone](https://github.com/robdobsn/PiBusRaider/wiki/Testing-the-Pi-Stand-Alone)
