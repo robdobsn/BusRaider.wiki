@@ -3,4 +3,4 @@
 * [BusRaider 1.7 Build Video](https://www.youtube.com/watch?v=akkhFuqRgis)
 * [BusRaider 1.6 Build Video - part 1 of 12](https://www.youtube.com/watch?v=CyE8oFtVzxQ&t=33s)
 # Build Notes
-
+[BusRaider 2.01 Build Notes](https://github.com/robdobsn/PiBusRaider/wiki/BusRaider-2.01-Build-Notes)  
