@@ -7,4 +7,4 @@ If the ESP32 has been previously programmed with BusRaider software it is quite 
 Open a terminal or command-prompt and change the current folder to the one containing the firmware.bin file that you downloaded from the releases page on github.  
 Then enter the following:  
 `curl -F "data=@firmware.bin" http://busraiderip/espFirmwareUpdate`  
-Where busraiderip is the IP address of your BusRaider
+_Where busraiderip is the IP address of your BusRaider_
