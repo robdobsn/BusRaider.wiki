@@ -1,5 +1,8 @@
 ## Useful resources
 [Bill of Materials](https://github.com/robdobsn/PiBusRaider/blob/master/PCB/V2-01/BusRaider%20V2.01%20BOM.csv)  
+## Sources for Raspberry Pi Zero
+[UK Pimoroni Pi Zero W (with pre-soldered headers)](https://shop.pimoroni.com/products/raspberry-pi-zero-wh-with-pre-soldered-header)
+[US Adafruit Pi Zero W (with pre-soldered headers)](https://www.adafruit.com/product/3708)
 ## Amended Component Values
 Note that some component values are amended from those described on the PCB
 * U10 is specified 74HCT74 on the PCB but should be 74HC74
