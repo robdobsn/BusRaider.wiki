@@ -3,3 +3,18 @@ The Immediate mode supports setting the WiFi settings but here we're going to us
 # Entering Immediate Mode
 Pressing F2 on your USB keyboard will put the BusRaider HDMI display into Immediate Mode. If you don't see the display below then check your USB keyboard is compatible - unfortunately only a small number of keyboards work with the Pi Bare Metal USPI drivers.
 ![Immediate Mode](https://github.com/robdobsn/PiBusRaider/blob/master/Blog/V2.0.35%20Immediate%20Mode.JPG)
+# Starting the test
+Press t and then enter to start the board test.
+![Board Test](https://github.com/robdobsn/PiBusRaider/blob/master/Blog/V2.0.35%20Immediate%20Mode%20Board%20Test%20Start.JPG)
+At this point you need to make sure that there is nothing connected into the backplane other than BusRaider.
+Once you are happy that nothing else is connected, press y to confirm and continue.
+# Testing BUSACK isn't held low
+The first test (which has already happened) involves the BUSACK line on the bus (this may sometimes be written BUSAK but it is the same line).  
+If all is ok up to this point you will see this message:  
+![Place BUSACK jumper](https://github.com/robdobsn/PiBusRaider/blob/master/Blog/V2.0.35%20Immediate%20Mode%20Board%20Test%20BUSACK%20Place%20Jumper.JPG)  
+But you will be notified at this point if there is a problem with the BUSACK line reading low by this message  
+![BUSACK Reads Low](https://github.com/robdobsn/PiBusRaider/blob/master/Blog/V2.0.35%20Immediate%20Mode%20Board%20Test%20BUSACK%20Held%20Low.JPG)  
+So if you see the failure message now is the time to re-inspect the board and check around Q4 and Q5 on the PCB for shorts.
+# Testing BUSACK isn't held high
+Next we test the same line to make sure it isn't held high. But this time we need the help of a jumper wire which should be placed as shown below:  
+![BUSACK Jumper to GND](https://github.com/robdobsn/PiBusRaider/blob/master/Blog/V2.0.35%20Board%20Test%20Jumper%20BUSACK%20to%20GND.jpg)
