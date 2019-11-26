@@ -8,4 +8,4 @@
 [Post Build Inspection](https://github.com/robdobsn/PiBusRaider/wiki/BusRaider-Post-Build-Inspection)
 ## Testing Steps
 1. [Testing the Pi Stand-Alone](https://github.com/robdobsn/PiBusRaider/wiki/Testing-the-Pi-Stand-Alone)
-2. [Testing the ESP32 Stand-Alone]()
+2. [Testing the ESP32 Stand-Alone (V2+ only)](https://github.com/robdobsn/PiBusRaider/wiki/Testing-the-ESP32-Stand-Alone-(V2--only))
