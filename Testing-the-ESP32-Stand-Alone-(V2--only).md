@@ -4,8 +4,7 @@ This can be tested by attaching a micro-USB cable and using a terminal emulator 
 * [TeraTerm (Windows)](https://ttssh2.osdn.jp/index.html.en)
 * Screen (Linux/Mac) - part of most OSX and most linux distributions
 You will need to find the right serial port for the board and select 115200 baud, no parity, 8 data bits and 1 stop bit and you should see something like this:
-`
-rst:0x1 (POWERON_RESET),boot:0x13 (SPI_FAST_FLASH_BOOT)
+`rst:0x1 (POWERON_RESET),boot:0x13 (SPI_FAST_FLASH_BOOT)
 configsip: 0, SPIWP:0xee
 clk_drv:0x00,q_drv:0x00,d_drv:0x00,cs0_drv:0x00,hd_drv:0x00,wp_drv:0x00
 mode:DIO, clock div:2
@@ -91,5 +90,4 @@ T: WiFiManager: Event SYSTEM_EVENT_STA_CONNECTED
 T: WiFiManager: Event SYSTEM_EVENT_STA_GOT_IP
 N: WiFiManager: GotIP 192.168.86.123
 N: WiFiManager: mDNS responder started with hostname busraider201
-N: WebServer: begun
-`
+N: WebServer: begun`
