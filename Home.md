@@ -16,6 +16,7 @@ the aspects which are unique to the specific retro computer (such as memory-mapp
 emulated by code running in bare-metal mode on a Raspberry Pi Zero. In addition, the BusRaider enables programs
 to be uploaded rapidly over WiFi (for instance in the snapshot formats commonly used to store entire system state
 in games machines, plus single step debugging of Z80 programs
-# BusRaider Wiki
-[Building and Testing BusRaider](https://github.com/robdobsn/PiBusRaider/wiki/Building-and-Testing-BusRaider)  
+# Building and Testing BusRaider
+[Building and Testing BusRaider](https://github.com/robdobsn/PiBusRaider/wiki/Building-and-Testing-BusRaider)
+# Ensuring BusRaider Firmware is Up-To-Date
 [Updating the Pi and ESP32 Firmware](https://github.com/robdobsn/PiBusRaider/wiki/Updating-the-Pi-and-ESP32-Firmware)  
