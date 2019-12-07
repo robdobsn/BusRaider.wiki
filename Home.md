@@ -8,4 +8,5 @@
 * [Building BusRaider](Building-BusRaider)  
 * [Testing BusRaider](Testing-BusRaider)  
 # Ensuring BusRaider Firmware is Up-To-Date
-* [Updating the Pi and ESP32 Firmware](Updating-the-Pi-and-ESP32-Firmware)  
+* [Updating the Pi Firmware](Updating-the-Pi-Firmware)  
+* [Updating the ESP32 Firmware](Updating-the-ESP32-Firmware)  
