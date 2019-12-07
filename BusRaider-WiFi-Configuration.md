@@ -4,7 +4,7 @@ At this point the status display on the HDMI monitor might look like this:
 > If you have a USB keyboard attached then you should see a different message saying that the USB keyboard has been found ok.
 
 The next thing to do is to get the BusRaider onto your WiFi network and there are two ways to do this:  
-* The simplest is to use the keyboard and HDMI display on the Raspberry Pi. 
+* The simplest is to use a USB keyboard and HDMI display connected to the Raspberry Pi Zero. 
 * Another method is to plug a micro USB cable into the ESP32 micro USB connector and then use a terminal program like TeraTerm or Screen (with 152000, N, 8, 1 serial settings)
 
 If you are using the USB keyboard on the Pi then press F2 to enter “Immediate Mode”. You should see confirmation on the HDMI display.
