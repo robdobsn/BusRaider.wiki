@@ -1,0 +1,1 @@
+* [Programming the ESP32 using the Over-the-Air (OTA) method](https://github.com/robdobsn/PiBusRaider/wiki/Programming-the-ESP32-using-the-Over-the-Air-(OTA)-method) (recommended BUT only works if the ESP32 is already running BusRaider software and has the same Flash partition layout)
