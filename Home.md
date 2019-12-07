@@ -5,6 +5,7 @@
 * [Prerequisites](BusRaider-Prerequisites)  
 * [How it Works](BusRaider-How-It-Works)
 * [Getting Started](BusRaider-Getting-Started)
+* [Getting the BusRaider on your WiFi](BusRaider-WiFi-Configuration)
 # Building and Testing BusRaider
 * [Building BusRaider](Building-BusRaider)  
 * [Testing BusRaider](Testing-BusRaider)  
