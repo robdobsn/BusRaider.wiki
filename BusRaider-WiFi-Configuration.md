@@ -36,7 +36,7 @@ the BusRaider’s ESP32 has been assigned by your network.
 
 ![BusRaider Initial Status Display (on HDMI monitor)](https://github.com/robdobsn/PiBusRaider/blob/master/Blog/V2.0.35%20Status%20WiFi%20Ok.JPG)
 
-If you still see "Not Connected" then you should first just try again in case you entered an incorrect ssid or password. If you still can't connect then you will need to follow the alternative method using a micro USB cable connected to the ESP32 and terminal emulator software. This method allows you to see all the diagnostic messages sent by the ESP32 as it tries to connect.  
+If you still see "WiFi not Connected" then you should first just try again in case you entered an incorrect ssid or password. If you still can't connect then you will need to follow the alternative method using a micro USB cable connected to the ESP32 and terminal emulator software. This method allows you to see all the diagnostic messages sent by the ESP32 as it tries to connect.  
 
 > Note that the WiFi support doesn’t work with all network security schemes (Enterprise security isn’t supported for
 > instance) and there may be issues with spaces or other odd characters in the password or SSID.
