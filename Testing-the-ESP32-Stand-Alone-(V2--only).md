@@ -1,5 +1,5 @@
 In version 2+ of BusRaider the ESP32 is a stand-alone module.  
-![ESP32 D1 Mini Module](https://github.com/robdobsn/PiBusRaider/blob/master/Blog/ESP32%20D1%20Mini%20Module.JPG)
+![ESP32 D1 Mini Module](https://github.com/robdobsn/PiBusRaider/blob/master/Blog/ESP32%20D1%20Mini%20Module.JPG)  
 This can be tested by attaching a micro-USB cable and using a terminal emulator such as:
 * [TeraTerm (Windows)](https://ttssh2.osdn.jp/index.html.en)
 * Screen (Linux/Mac) - part of most OSX and most linux distributions
