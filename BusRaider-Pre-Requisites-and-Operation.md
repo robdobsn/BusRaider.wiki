@@ -5,8 +5,7 @@ works with the following:
 extension slot which enables the bus to be expanded.  
 • [RC2014 original backplane pro](https://rc2014.co.uk/modules/backplane-pro/)
 # Processor boards
-• [Original Z80 2.1 CPU board for RC2014](https://www.tindie.com/products/semachthemonkey/z80-cpu-v21-
-for-enhanced-bus-rc2014/)  
+• [Original Z80 2.1 CPU board for RC2014](https://www.tindie.com/products/semachthemonkey/z80-cpu-v21-for-enhanced-bus-rc2014/)  
 • [Steve Cousins Z180 processor board](https://www.tindie.com/products/tindiescx/sc111-z180-cpu-modulekit-for-rc2014/). To use this board to its full potential it [needs to be modified as shown in this blog post](  https://robdobson.com/2019/10/z180-50mhz-with-the-busraider/) (there’s a link to a video in there
 too)  
 # Memory boards
