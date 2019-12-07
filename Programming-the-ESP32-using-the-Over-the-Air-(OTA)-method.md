@@ -4,7 +4,7 @@ If the ESP32 has been previously programmed with BusRaider software it is quite 
 > * This method uses the curl program which is distributed with Linux and is now part of Windows too  
 > * Make a note of the IP address of your BusRaider - this is shown in the HDMI display at the top-right of the window. If you don't have an HDMI display connected then you can see the IP address in the ESP32 Diagnostics Log. This is referred to below as "busraiderip"
 # Download the ESP32 firmware
-[Downloaded a BusRaider release](https://github.com/robdobsn/PiBusRaider/wiki/Downloading-the-Latest-Firmware).
+[Download a BusRaider release](https://github.com/robdobsn/PiBusRaider/wiki/Downloading-the-Latest-Firmware).
 # Steps to program
 Open a terminal or command-prompt and change the current folder to the one containing the firmware.bin file that you downloaded from the releases page on github.  
 Then enter the following:  
