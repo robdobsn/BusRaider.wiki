@@ -14,7 +14,7 @@ If you are not using a conventional backplane then the BusRaider will require th
 • [Steve Cousins Z180 processor board](https://www.tindie.com/products/tindiescx/sc111-z180-cpu-modulekit-for-rc2014/). To use this board to its full potential it [needs to be modified as shown in this blog post](  https://robdobson.com/2019/10/z180-50mhz-with-the-busraider/) (there’s a link to a video in there
 too)  
 # Memory boards
-• [1MB Linear/Paged RAM/ROM](https://easyeda.com/robdobsn/1m-linear-paged-ram-rom-v3-0) **RECOMMENDED** (it should also be available on Tindie if you search for it). This board can be used to run Wayne Warthen’s RomWBW with RAM or ROM in the lower 512K. It is also fine to use to run as a linear board as the electronics allows switching into and out of page mode when the board mode jumper is in the LINEAR position.  
+• [1MB Linear/Paged RAM/ROM](https://easyeda.com/robdobsn/1m-linear-paged-ram-rom-v3-0) **RECOMMENDED** (it should also be available on Tindie if you search for it). This board can be used to run Wayne Warthen’s RomWBW with RAM or ROM in the lower 512K. It is also fine to use to run as a linear board as the electronics allows switching into and out of page mode when the board mode jumper is in the LINEAR position. If using this board (or any that supports the PAGE line) then make sure you install the PAGE jumper on the BusRaider.  
 • [64K RAM module for RC2014](https://www.tindie.com/products/semachthemonkey/64k-ram-module-forrc2014-z80-homebrew-computer) Note that this board does not support paging, so it does not work for single-step debugging or tracing.  
 • [512K RAM/ROM ](https://www.tindie.com/products/semachthemonkey/512k-rom-512k-ram-romwbwmodule-for-rc2014/) This board does not support paging, so it does not work for single-step debugging or tracing.  
 # USB Keyboard (connect to Pi Zero USB - not PWR)
@@ -26,3 +26,10 @@ One that I have tested is the [Logitech K400](https://www.amazon.co.uk/Logitech-
 An HDMI monitor is used to see the main output from the BusRaider and memory-mapped graphics.  
 Not all monitors work – the Pi is set in 1600x900 mode so the chosen monitor must be able to display this resolution and this is not supported by all monitors although the majority that I have tried do work and all modern monitors seem to work  
 The HDMI connector on a Pi Zero is smaller than the standard HDMI so an [adapter is needed such as this one](https://thepihut.com/products/adafruit-mini-hdmi-plug-to-standard-hdmi-jack-adapter)
+# Clock Module
+It is **NOT** recommended to install a clock module or use any clock for the Z80 other than the one the BusRaider generates. If you decide to use an external clock module (or your processor board has a clock at a speed you are happy with) then you **MUST** remove the CLOCK jumper on the BusRaider or you will have a clash of clocks.  
+It is strongly recommended to use the clock the BusRaider generates as this can be varied to approximate the speed of an original computer such as ZX Spectrum or TRS80. If you wish to use the BusRaider clock generation then the CLOCK jumper must be fitted on the BusRaider.
+# Serial Port Board
+A serial port (68B50 / Z80 SIO / etc) can be used but this is **NOT** necessary assuming the software you wish to run on the Z80 supports the standard RC2014 68B50 as the the BusRaider can emulate a 6850 without the need for a separate board.  
+# Visual Studio Code Z80 Add-On
+To do single-step debugging of Z80 code an add-on to Visual Studio Code called [Z80 Debug](https://github.com/maziac/z80-debug) is used. This performs single-step debugging of Z80 programs and shows register and memory contents in a modern UI.
