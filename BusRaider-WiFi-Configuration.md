@@ -1,7 +1,7 @@
 At this point the status display on the HDMI monitor might look like this:  
 ![BusRaider Initial Status Display (on HDMI monitor)](https://github.com/robdobsn/PiBusRaider/blob/master/Blog/V2.0.35%20Status%20WiFi%20Not%20Connected.JPG)  
 
-> If you have a USB keyboard attached then you should see a different message saying that the USB keyboard has been found ok.
+> If you don't have a USB keyboard attached to the Pi Zero then you will see a different message saying that the USB keyboard has not been found.
 
 The next thing to do is to get the BusRaider onto your WiFi network and there are two ways to do this:  
 * The simplest is to use a USB keyboard and HDMI display connected to the Raspberry Pi Zero. 
