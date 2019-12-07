@@ -2,7 +2,7 @@ Once you have built and tested your BusRaider you are ready to set up an initial
 # Simple Initial Configuration
 A simple set-up is recommended to start with such as a PRO backplane with:  
 * BusRaider  
-* 1MB Linear/Paged RAM/ROM or 64K RAM or 512K RAM 512K ROM boards  
+* 1MB Linear/Paged RAM/ROM **_or_** 64K RAM **_or_** 512K RAM 512K ROM boards  
 * Z80 or Z180 processor  
 
 Please make sure you have read the [Prerequisites](BusRaider-Prerequisites) and have chosen boards which are compatible with the BusRaider.  
