@@ -1,5 +1,5 @@
 At this point the status display on the HDMI monitor might look like this:  
-![BusRaider Initial Status Display (on HDMI monitor)](https://github.com/robdobsn/PiBusRaider/blob/master/Blog/V2.0.35%20Testing%20Pi%20Stand%20Alone.JPG)  
+![BusRaider Initial Status Display (on HDMI monitor)](https://github.com/robdobsn/PiBusRaider/blob/master/Blog/V2.0.35%20Status%20WiFi%20Not%20Connected.JPG)  
 
 > If you have a USB keyboard attached then you should see a different message saying that the USB keyboard has been found ok.
 
@@ -7,7 +7,13 @@ The next thing to do is to get the BusRaider onto your WiFi network and there ar
 * The simplest is to use a USB keyboard and HDMI display connected to the Raspberry Pi Zero. 
 * Another method is to plug a micro USB cable into the ESP32 micro USB connector and then use a terminal program like TeraTerm or Screen (with 152000, N, 8, 1 serial settings)
 
+# Setting WiFi Using Immediate Mode
+
 If you are using the USB keyboard on the Pi then press F2 to enter “Immediate Mode”. You should see confirmation on the HDMI display.
+
+![BusRaider Initial Status Display (on HDMI monitor)](https://github.com/robdobsn/PiBusRaider/blob/master/Blog/V2.0.35%20Status%20Immediate%20Mode%20for%20WiFi%20Setup.JPG)
+
+# Common to Both Methods
 
 In either case you then enter (with either the USB keyboard or in the terminal emulator) your WiFi network SSID and password together with an optional “hostname” as follows:  
 
@@ -26,8 +32,11 @@ For example you may enter:
 `w/MyWifi/mypassword/busraider`
 
 After you have entered this command, wait a short time and you should see the HDMI display update with the IP address that
-the BusRaider’s ESP32 has been assigned by your network. See the screen shot in the previous section under WiFi 
-IP: on the right-side status panel. If this doesn’t happen then you could check the output on the terminal emulator
-connected via the FTDI cable (if you have one) or just try again in case you entered an incorrect ssid or password.
-Note that the WiFi support doesn’t work with all network security schemes (Enterprise security isn’t supported for
-instance) and there may be issues with spaces or other odd characters in the password or SSID.
+the BusRaider’s ESP32 has been assigned by your network.  
+
+![BusRaider Initial Status Display (on HDMI monitor)](https://github.com/robdobsn/PiBusRaider/blob/master/Blog/V2.0.35%20Status%20WiFi%20Ok.JPG)
+
+If you still see "Not Connected" then you should first just try again in case you entered an incorrect ssid or password. If you still can't connect then you will need to follow the alternative method using a micro USB cable connected to the ESP32 and terminal emulator software. This method allows you to see all the diagnostic messages sent by the ESP32 as it tries to connect.  
+
+> Note that the WiFi support doesn’t work with all network security schemes (Enterprise security isn’t supported for
+> instance) and there may be issues with spaces or other odd characters in the password or SSID.
