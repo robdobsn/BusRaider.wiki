@@ -1,6 +1,6 @@
 # The BusRaider
 [Product Description](BusRaider-Overview)  
-[Pre-Requisites](BusRaider-Pre-Requisites)  
+[Prerequisites](BusRaider-Prerequisites)  
 # Building and Testing BusRaider
 [Building and Testing BusRaider](https://github.com/robdobsn/PiBusRaider/wiki/Building-and-Testing-BusRaider)
 # Ensuring BusRaider Firmware is Up-To-Date
