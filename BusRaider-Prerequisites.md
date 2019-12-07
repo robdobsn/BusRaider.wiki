@@ -18,7 +18,11 @@ too)
 • [64K RAM module for RC2014](https://www.tindie.com/products/semachthemonkey/64k-ram-module-forrc2014-z80-homebrew-computer) Note that this board does not support paging, so it does not work for single-step debugging or tracing.  
 • [512K RAM/ROM ](https://www.tindie.com/products/semachthemonkey/512k-rom-512k-ram-romwbwmodule-for-rc2014/) This board does not support paging, so it does not work for single-step debugging or tracing.  
 # USB Keyboard (connected to the Pi USB - not PWR - connector)
-[An OTG adapter](https://www.amazon.co.uk/Micro-Adapter-Male-Female-Black-x-2) is generally required for the micro USB connector on the Pi Zero (W)  
 A USB keyboard is used to interact with the target computer, set the WiFi settings, run tests, etc.  
 Note that not all USB keyboard work.   
 One that I have tested is the [Logitech K400](https://www.amazon.co.uk/Logitech-Wireless-Keyboard-Windows-Android/dp/B00XJ3LVPI) which is a wireless keyboard with a “unifying receiver”
+[An OTG adapter](https://www.amazon.co.uk/Micro-Adapter-Male-Female-Black-x-2) is generally required for the micro USB connector on the Pi Zero (W)  
+# HDMI Monitor and Cable
+An HDMI monitor is used to see the main output from the BusRaider and memory-mapped graphics.  
+Not all monitors work – the Pi is set in 1600x900 mode so the chosen monitor must be able to display this resolution and this is not supported by all monitors although the majority that I have tried do work and all modern monitors seem to work  
+The HDMI connector on a Pi Zero is smaller than the standard HDMI so an [adapter is needed such as this one](https://thepihut.com/products/adafruit-mini-hdmi-plug-to-standard-hdmi-jack-adapter)
