@@ -17,7 +17,7 @@ too)
 • [1MB Linear/Paged RAM/ROM](https://easyeda.com/robdobsn/1m-linear-paged-ram-rom-v3-0) **RECOMMENDED** (it should also be available on Tindie if you search for it). This board can be used to run Wayne Warthen’s RomWBW with RAM or ROM in the lower 512K. It is also fine to use to run as a linear board as the electronics allows switching into and out of page mode when the board mode jumper is in the LINEAR position.  
 • [64K RAM module for RC2014](https://www.tindie.com/products/semachthemonkey/64k-ram-module-forrc2014-z80-homebrew-computer) Note that this board does not support paging, so it does not work for single-step debugging or tracing.  
 • [512K RAM/ROM ](https://www.tindie.com/products/semachthemonkey/512k-rom-512k-ram-romwbwmodule-for-rc2014/) This board does not support paging, so it does not work for single-step debugging or tracing.  
-# USB Keyboard (connected to the Pi USB - not PWR - connector)
+# USB Keyboard (connect to Pi Zero USB - not PWR)
 A USB keyboard is used to interact with the target computer, set the WiFi settings, run tests, etc.  
 Note that not all USB keyboard work.   
 One that I have tested is the [Logitech K400](https://www.amazon.co.uk/Logitech-Wireless-Keyboard-Windows-Android/dp/B00XJ3LVPI) which is a wireless keyboard with a “unifying receiver”
