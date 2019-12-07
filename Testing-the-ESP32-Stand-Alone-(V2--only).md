@@ -2,7 +2,7 @@ In version 2+ of BusRaider the ESP32 is a stand-alone module.
 ![ESP32 D1 Mini Module](https://github.com/robdobsn/PiBusRaider/blob/master/Blog/ESP32%20D1%20Mini%20Module.JPG)  
 This can be tested by attaching a micro-USB cable and using a terminal emulator such as:
 * [TeraTerm (Windows)](https://ttssh2.osdn.jp/index.html.en)
-* Screen (Linux/Mac) - part of most OSX and most linux distributions
+* Screen (Linux/Mac) - part of most OSX and most linux distributions  
 ## Sample Terminal output
 You will need to find the right serial port for the board and select 115200 baud, no parity, 8 data bits and 1 stop bit and you should see something like this:  
 `rst:0x1 (POWERON_RESET),boot:0x13 (SPI_FAST_FLASH_BOOT)`  
@@ -37,3 +37,6 @@ You will need to find the right serial port for the board and select 115200 baud
 `T: WebServer: Adding static resource / mime text/html encoding  len 72036`
 `T: WebServer: Adding static resource /TerminalEmulator.js mime text/javascript e                                                                       ncoding  len 5699`
 `......`
+# Problem Indications
+If you don't see any output from the ESP32 then check the serial port and that the red LED on the ESP32 board is on. Make sure the baud rate and other serial settings are correct and try pressing the reset button. Each module sent out in the kit has been programmed and tested to this point so you shouldn't see an issue.  
+If you don't see text which mentions BusRaiderESP32 but you do see some text then make sure the ESP32 has been programmed as explained in the section on [Updating the Pi and ESP32 Firmware](https://github.com/robdobsn/PiBusRaider/wiki/Updating-the-Pi-and-ESP32-Firmware)  
