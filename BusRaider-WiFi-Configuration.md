@@ -19,7 +19,7 @@ Where:
 * / is used as a separator between the parameters to the command  
 * YOURSSID is the SSID of your network (doesn’t have to be all caps I’ve just done that for effect)  
 * YOURPASSWORD is the password to your network. At present this assumes the network is secure.  
-* YOURHOSTNAME is the hostname you want the BusRaider to appear as on your network. So that, for instance, if you chose the hostname busraider then when you are using the chrome browser (although maybe not other browsers) you can type just busraider into the address bar and see the Web UI for the BusRaider appear.
+* YOURHOSTNAME is the hostname you want the BusRaider to appear as on your network (this may be useful with the Chrome browser for instance).
 
 For example you may enter:
 
