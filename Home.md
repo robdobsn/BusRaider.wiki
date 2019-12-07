@@ -1,6 +1,9 @@
 # The BusRaider
+[This is a Hobby Project](This-Is-A-Hobby-Project)
+There is a support forum here.
 [Product Description](BusRaider-Overview)  
 [Prerequisites](BusRaider-Prerequisites)  
+[How it Works](BusRaider-How-It-Works)
 # Building and Testing BusRaider
 [Building and Testing BusRaider](https://github.com/robdobsn/PiBusRaider/wiki/Building-and-Testing-BusRaider)
 # Ensuring BusRaider Firmware is Up-To-Date
