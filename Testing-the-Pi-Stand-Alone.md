@@ -8,4 +8,4 @@ Then insert the SD card into the SD card slot on the Pi Zero
 * Connect the Pi PWR connector to a micro-USB cable that can supply over 1A
 ## Pi Display when functioning normally
 On the HDMI display you should see something like the following in the top-right corner:
-![BusRaider Initial Status Display (on HDMI monitor)](https://github.com/robdobsn/PiBusRaider/blob/master/Blog/Busraider%202.01%20Version%20info.jpg)
+![BusRaider Initial Status Display (on HDMI monitor)](https://github.com/robdobsn/PiBusRaider/blob/master/Blog/V2.0.35%20Testing%20Pi%20Stand%20Alone.JPG)
