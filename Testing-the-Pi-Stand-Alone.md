@@ -1,6 +1,6 @@
 BusRaider uses a Raspberry Pi Zero which requires an SD Card (supplied in the kit) to be inserted before use. Please note that the Pi Zero does not run Raspbian or other Linux operating system. Only program the SD card with the files specified in the link below.
 ## Programming and inserting the SD Card
-In the kit the SD card is pre-programmed but it is a good idea to download and install the latest BusRaider programs for the Pi as described in the [Updating the Pi and ESP32 Firmware](Updating-the-Pi-and-ESP32-Firmware) section
+In the kit the SD card is pre-programmed but it is a good idea to download and install the latest BusRaider programs for the Pi as described in the [Updating the Pi and ESP32 Firmware](Updating-the-Pi-and-ESP32-Firmware) section.
 Then insert the SD card into the SD card slot on the Pi Zero
 ## Connecting the Pi
 Connect an HDMI cable to the Pi and attach to an HDMI monitor
