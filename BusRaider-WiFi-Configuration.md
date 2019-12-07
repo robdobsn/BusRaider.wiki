@@ -1,7 +1,7 @@
 At this point the status display on the HDMI monitor might look like this:  
 ![BusRaider Initial Status Display (on HDMI monitor)](https://github.com/robdobsn/PiBusRaider/blob/master/Blog/V2.0.35%20Testing%20Pi%20Stand%20Alone.JPG)  
 
-> _If you have a USB keyboard attached then you should see a different message saying that the USB keyboard has been found ok.  _
+> If you have a USB keyboard attached then you should see a different message saying that the USB keyboard has been found ok.
 
 The next thing to do is to get the BusRaider onto your WiFi network and there are two ways to do this:  
 * The simplest is to use the keyboard and HDMI display on the Raspberry Pi. 
