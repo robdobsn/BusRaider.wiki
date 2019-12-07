@@ -3,9 +3,9 @@ BusRaider uses a Raspberry Pi Zero which requires an SD Card (supplied in the ki
 In the kit the SD card is pre-programmed but it is a good idea to download and install the latest BusRaider programs for the Pi as described in the [Updating the Pi and ESP32 Firmware](Updating-the-Pi-and-ESP32-Firmware) section.
 Then insert the SD card into the SD card slot on the Pi Zero
 ## Connecting the Pi
-Connect an HDMI cable to the Pi and attach to an HDMI monitor
-Connect a USB keyboard to the Pi USB connector (not the PWR connector)
-Connect the Pi PWR connector to a micro-USB cable that can supply over 1A
+* Connect an HDMI cable to the Pi and attach to an HDMI monitor
+* Connect a USB keyboard to the Pi USB connector (not the PWR connector)
+* Connect the Pi PWR connector to a micro-USB cable that can supply over 1A
 ## Pi Display when functioning normally
 On the HDMI display you should see something like the following in the top-right corner:
 [BusRaider Initial HDMI Display](https://github.com/robdobsn/PiBusRaider/blob/master/Blog/Busraider%202.01%20Version%20info.jpg)
