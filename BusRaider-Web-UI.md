@@ -5,8 +5,7 @@ the yellow status text.
 * The hostname (if using Chrome) that you chose when assigning WiFi settings (maybe you followed the example I gave and
 entered busraider)  
 
-In either case you should see the Web UI which should look something like this (although the file list at the bottom
-will probably be empty):  
+In either case you should see the Web UI which should look something like this:  
 
 ![BusRaider Web UI](https://github.com/robdobsn/PiBusRaider/blob/master/Blog/V2.0.35%20WebUI%20Empty%20File%20List.JPG)  
 
