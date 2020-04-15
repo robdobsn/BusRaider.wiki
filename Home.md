@@ -25,8 +25,9 @@
 * [Demo Mode Setup](Demo-Mode-Setup)
 ### Debugging Features
 * [Debugging a Program](Debugging-a-Program)
-### Other Features
-* [Telnet](Telnet)
+### Additional Hardware Notes
+* [Z180 Support](Z180-Support)
+* [64K Memory Board Modification for PAGE](64K-Memory-Modification)
 ### Ensuring BusRaider Firmware is Up-To-Date
 * [Updating the Pi Firmware](Updating-the-Pi-Firmware)  
 * [Updating the ESP32 Firmware](Updating-the-ESP32-Firmware)  
