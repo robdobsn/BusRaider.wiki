@@ -15,6 +15,8 @@ If you are using the USB keyboard on the Pi then press F2 to enter “Immediate 
 
 # Setting WiFi using a Terminal Emulator
 
+First connect at micro-USB cable to the ESP32 and to your computer. Then run a serial terminal emulator program on your computer.
+
 On windows there are a variety of serial terminal emulators and I would recommend TeraTerm but many others will work fin. For linux/mac the screen utility can be used.
 
 The serial settings to use are 152000, N, 8, 1
