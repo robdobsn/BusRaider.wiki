@@ -33,3 +33,4 @@
 * [Updating the ESP32 Firmware](Updating-the-ESP32-Firmware)  
 ### How BusRaider Works
 * [How it Works](BusRaider-How-It-Works)
+* [Direct Bus Control](Direct-Bus-Control)
