@@ -6,7 +6,8 @@ The BusRaider provides a wealth of features for an RC2014-based retro-computer:
 * Tracing of every bus access the Z80 makes with streaming over WiFi
 * Telnet support for local or remote access to a serial-enabled machine (or 6850 emulator)
 * Demo-mode to allow you to show off your RC2014’s amazing abilities at the click of a button!
-* Bus control functionality allowing a REST API to be used to set addr, data, MREQ strobe, WR, etc
+* Bus control functionality allowing a REST API to be used to set addr, data, MREQ strobe, WR, etc 
+
 It’s also a new way to run retro software, including games, neither a clone of a retro computer or a pure emulator
 but a blend of the two. It uses a real retro computer (the RC2014) as its base, so the code runs on a genuine Z80 but
 the aspects which are unique to the specific retro computer (such as memory-mapped display, keyboard, etc) are
