@@ -5,16 +5,28 @@
 * [Product Description](BusRaider-Overview)  
 * [Prerequisites](BusRaider-Prerequisites)  
 * [How it Works](BusRaider-How-It-Works)
-* [Getting Started](BusRaider-Getting-Started)
-* [Getting the BusRaider on your WiFi](BusRaider-WiFi-Configuration)
-* [The BusRaider Web UI](BusRaider-Web-UI)
-* [Selecting a Target Machine](BusRaider-Target-Machine)
-* [Machine Options](Machine-Options)
-* [Jumper Settings](Jumper-Settings)
-# Building and Testing BusRaider
+### Building and Testing BusRaider
 * [Building BusRaider](Building-BusRaider)  
 * [Testing BusRaider](Testing-BusRaider)  
 * [Diagnostic Messages](Diagnostic-Messages)
-# Ensuring BusRaider Firmware is Up-To-Date
+### Getting Started
+* [Getting Started](BusRaider-Getting-Started)
+* [Getting the BusRaider on your WiFi](BusRaider-WiFi-Configuration)
+* [Jumper Settings](Jumper-Settings)
+### BusRaider WebUI
+* [The BusRaider Web UI](BusRaider-Web-UI)
+* [Selecting a Target Machine](BusRaider-Target-Machine)
+* [Running Z80 Software](Running-Z80-Software)
+* [Z80 Machine Control](Z80-Machine-Control)
+* [Storing Programs](Storing-Programs)
+* [Browser Terminal Emulation](Browser-Terminal-Emulation)
+* [Machine Options](Machine-Options)
+### Demo Mode
+* [Demo Mode Setup](Demo-Mode-Setup)
+### Debugging Features
+* [Debugging a Program](Debugging-a-Program)
+### Other Features
+* [Telnet](Telnet)
+### Ensuring BusRaider Firmware is Up-To-Date
 * [Updating the Pi Firmware](Updating-the-Pi-Firmware)  
 * [Updating the ESP32 Firmware](Updating-the-ESP32-Firmware)  
