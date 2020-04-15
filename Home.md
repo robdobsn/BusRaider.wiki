@@ -10,9 +10,11 @@
 * [The BusRaider Web UI](BusRaider-Web-UI)
 * [Selecting a Target Machine](BusRaider-Target-Machine)
 * [Machine Options](Machine-Options)
+* [Jumper Settings](Jumper-Settings)
 # Building and Testing BusRaider
 * [Building BusRaider](Building-BusRaider)  
 * [Testing BusRaider](Testing-BusRaider)  
+* [Diagnostic Messages](Diagnostic-Messages)
 # Ensuring BusRaider Firmware is Up-To-Date
 * [Updating the Pi Firmware](Updating-the-Pi-Firmware)  
 * [Updating the ESP32 Firmware](Updating-the-ESP32-Firmware)  
