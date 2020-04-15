@@ -16,7 +16,7 @@ What we are seeing here is a view of the data bus and control bus while opcode i
 
 ```
   	0x00,                       // nop - in case previous instruction was prefixed
-0xdd, 0x21, 0x00, 0x00,     // ld ix, xxxx
+        0xdd, 0x21, 0x00, 0x00,     // ld ix, xxxx
         0xfd, 0x21, 0x00, 0x00,     // ld iy, xxxx
         0x21, 0x00, 0x00,           // ld hl, xxxx
         0x11, 0x00, 0x00,           // ld de, xxxx
