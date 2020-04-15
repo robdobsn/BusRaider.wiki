@@ -12,6 +12,8 @@ One game that I enjoy playing is Galaxy Invasion. The file I used for this is ca
 
 ![Galaxy](https://github.com/robdobsn/PiBusRaider/blob/master/Blog/V2.0.35%20TRS80%20Galaxy%20Invasion.jpg)
 
+Note that for the TRS80 the F1 key is used for CLEAR. This is needed to start the Galaxy Invasion game. When running a program in this way the program is placed directly into memory using the BUSRQ/BUSACK mechanism and execution is performed by inserting a small "starter" program into the video buffer.
+
 Part of this video concerns playing this [Playing Galaxy Invasion Fast](https://www.youtube.com/watch?v=TtGxvJQzTIk)
 
 Have fun experimenting with this and other software.
