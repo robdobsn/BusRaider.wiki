@@ -2,7 +2,7 @@ Running a TRS80 involves simply selecting the machine from the drop-down menu. Y
 
 ![TRS80 Guff](https://github.com/robdobsn/PiBusRaider/blob/master/Blog/V2.0.35%20TRS80%20Guff.jpg)
 
-To get the machine working properly you will need to run a TRS80 ROM. This can be done by drag-and-drop to the run-immediately section or, ideally, download the level1.rom file to the file storage on the ESP32 and select the run option. You should see:
+To get the machine working properly you will need to run a TRS80 ROM - I found one here: [TRS80 Level1 ROM](https://github.com/lkesteloot/trs80/tree/master/roms). This can be done by drag-and-drop to the run-immediately section or, ideally, download the level1.rom file to the file storage on the ESP32 and select the run option. You should see:
 
 ![Level1 ROM](https://github.com/robdobsn/PiBusRaider/blob/master/Blog/V2.0.35%20TRS80%20Level%201%20Ready.jpg)
 
