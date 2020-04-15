@@ -10,6 +10,8 @@ Operation in each of these cases depends on the use of wait-state generation to 
 NOTE: This option isn’t available in the current BusRaider version and programs are always executed by inserting instructions into the RAM (video memory) of the target machine. It will probably be restored in future. In the case of 
 target program execution with opcode injection, the bus control sequence looks as follows:
 
+![Opcode Inject](https://github.com/robdobsn/PiBusRaider/blob/master/Blog/OpcodeInject1.png) 
+
 What we are seeing here is a view of the data bus and control bus while opcode insertion takes place for program execution. The actual instructions being injected are shown below. For each actual opcode (including prefixes 0xDD, 0xED, 0xFD and 0xCB) the M1 line is asserted (low) and the BusRaider uses this to synchronize the start of the sequence. You can see the PAGE line at the bottom which is active (low) when opcodes or data are being inserted onto the Z80 bus. Looking at the blue line you should see the same opcodes and data as in the table below, starting after the leading 0x0000.
 
 ```
@@ -64,8 +66,6 @@ Looking at the entirety of what happens when you click step in the debug UI:
 * The BUSRQ is released and the processor is freed to execute but with wait-state generation enabled on all memory requests and this results in it being held at the very next M1 cycle 
 
 The logic analyser capture below shows this entire activity including both the register get and the subsequent RAM grab.
-
-![Opcode Inject](https://github.com/robdobsn/PiBusRaider/blob/master/Blog/OpcodeInject1.png) 
 
 ![RAM Grab](https://github.com/robdobsn/PiBusRaider/blob/master/Blog/RamGrab1.png)
 
