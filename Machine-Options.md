@@ -24,7 +24,7 @@ As indicated in the table above, specific hardware can be turned on/off using th
 | pageOut | "" or "busPAGE" | "busPAGE" | busPAGE indicates the bus line PAGE can be used to disable this board’s memory |
 | bankHw | "PAGED" or "LINEAR" | "LINEAR" | PAGED indicates that the paging (bank) registers (74x670) should be used. LINEAR indicates bus address lines A16..A19 should be used for memory addressing. |
 | memSizeK | 64, 128, 256, 512, 1024 | 1024 | Size of RAM board. This is currently used for target memory tracking and there is no real reason for setting below 1024 at present. |
-| memOpt | "" or "STAYBANKED" or "EMULATELINEAR" | "STAYBANKED"| STAYBANKED indicates that the memory card should be left in Paged mode even though the jumper is set to Linear. This allows software selection of the memory mode which can be useful for switching between software that expects paged/banked memory like RomWBW and software expecting linear memory. EMULATELINEAR fills the banked/paged memory card's registers (74x670) with sequential pages (ad enables register output) so that the memory works with programs expecting a linear 64K address space. |
+| memOpt | "" or "STAYBANKED" or "EMULATELINEAR" | "STAYBANKED"| STAYBANKED indicates that the memory card should be left in Paged mode even though the jumper is set to Linear. This allows software selection of the memory mode which can be useful for switching between software that expects paged/banked memory like RomWBW and software expecting linear memory. EMULATELINEAR fills the banked/paged memory card's registers (74x670) with sequential pages (and enables register output) so that the memory works with programs expecting a linear 64K address space. |
 
 ### Examples
 An example for a Serial Terminal:
