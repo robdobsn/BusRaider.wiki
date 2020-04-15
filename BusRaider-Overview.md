@@ -8,11 +8,6 @@ The BusRaider provides a wealth of features for an RC2014-based retro-computer:
 * Demo-mode to allow you to show off your RC2014’s amazing abilities at the click of a button!
 * Bus control functionality allowing a REST API to be used to set addr, data, MREQ strobe, WR, etc 
 
-BusRaider is also a new way to run retro software, including games, neither a clone of a retro computer or a pure emulator
-but a blend of the two. It uses a real retro computer (the RC2014) as its base, so the code runs on a genuine Z80 but
-the aspects which are unique to the specific retro computer (such as memory-mapped display, keyboard, etc) are
-emulated by code running in bare-metal mode on a Raspberry Pi Zero.
+BusRaider is also a new way to run retro software, including games, neither a clone of a retro computer or a pure emulator but a blend of the two. It uses a real retro computer (the RC2014) as its base, so the code runs on a genuine Z80 but the aspects which are unique to the specific retro computer (such as memory-mapped display, keyboard, etc) are emulated by code running in bare-metal mode on a Raspberry Pi Zero.
 
-In addition, the BusRaider enables programs
-to be uploaded rapidly over WiFi (for instance in the snapshot formats commonly used to store entire system state
-in games machines, plus single step debugging of Z80 programs
+In addition, the BusRaider enables programs to be uploaded rapidly over WiFi (for instance in the snapshot formats commonly used to store entire system state in games machines) plus single step debugging of Z80 programs
