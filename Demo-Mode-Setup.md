@@ -13,9 +13,13 @@ The file must contain a list called “demo” which is a list of objects, each 
 For example here is a Demo Mode file which runs a number of programs on different machines. Each time the Demo button is pressed a different game or system ROM prompt will be started on the specified machine.
 
 `
+
 {"demo":
+
   [
+
     {"file":"level1.rom", "mc":"TRS80"},
+
     {"file":"galinv1d.cmd", "mc":"TRS80", "preload":["level1.rom"]}
     {"file":"48.rom", "mc":"ZX Spectrum"},
     {"file":"lissajous.rom", "mc":"Rob's Z80"}
