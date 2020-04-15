@@ -15,6 +15,7 @@ For example here is a Demo Mode file which runs a number of programs on differen
 `
 {"demo":[
     {"file":"level1.rom", "mc":"TRS80"},
+
     {"file":"galinv1d.cmd", "mc":"TRS80", "preload":["level1.rom"]}
     {"file":"48.rom", "mc":"ZX Spectrum"},
     {"file":"lissajous.rom", "mc":"Rob's Z80"}
