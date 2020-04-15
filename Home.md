@@ -15,10 +15,12 @@
 ### BusRaider WebUI
 * [The BusRaider Web UI](BusRaider-Web-UI)
 * [Selecting a Target Machine](BusRaider-Target-Machine)
-* [Running Z80 Software](Running-Z80-Software)
 * [Z80 Machine Control](Z80-Machine-Control)
 * [Storing Programs](Storing-Programs)
-* [Browser Terminal Emulation](Browser-Terminal-Emulation)
+* [Serial Terminal Machines](Serial Terminal Machines)
+* [TRS80 Emulation](TRS80-Emulation)
+* [ZX Spectrum Emulation](ZX-Spectrum-Emulation)
+* [Rob's Z80](Robs-Z80-Emulation)
 * [Machine Options](Machine-Options)
 ### Demo Mode
 * [Demo Mode Setup](Demo-Mode-Setup)
