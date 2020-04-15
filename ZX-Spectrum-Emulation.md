@@ -1,0 +1,14 @@
+Running a ZX Spectrum display emulation involves selecting the machine from the drop-down and you should see something like:
+
+![ZXSpectrum guff](https://github.com/robdobsn/PiBusRaider/blob/master/Blog/V2.0.35%20ZX%20Spectrum%20Guff.jpg)
+
+Then find the Spectrum 48K ROM binary and drag to the file system. Then run and you should see:
+
+![Spectrum 48K](https://github.com/robdobsn/PiBusRaider/blob/master/Blog/V2.0.35%20ZX%20Spectrum%2048K%20ROM.jpg)
+
+Some games work well including Manic Miner:
+
+![Manic Opening](https://github.com/robdobsn/PiBusRaider/blob/master/Blog/V2.0.35%20ZX%20Spectrum%20Manic%20Miner%20Opening%20Screen.jpg)
+
+![Manic Cavern](https://github.com/robdobsn/PiBusRaider/blob/master/Blog/V2.0.35%20ZX%20Spectrum%20Manic%20Miner%20Central%20Cavern.jpg)
+
