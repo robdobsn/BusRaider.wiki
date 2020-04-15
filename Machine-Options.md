@@ -13,7 +13,7 @@ Top-level options available are as follows:
 | keyboardType | "US", "UK", "FR", "DE", "IT", "ES"  | "UK" | Sets the keyboard mapping used for Serial Terminal machines - other machines use different keyboard mappings |
 | hw | json-list-of-hardware  | [] | allows specific hardware to be configured, e.g. the 1MB Linear/Paged RAM/ROM card which is described below |
 
-#Hardware Options
+# Hardware Options
 
 As indicated in the table above, specific hardware can be turned on/off using the "hw" settings list. Note that the settings in the table below are entries in a JSON object {} which needs to be in the "hw":[] list - see the example below.
 
