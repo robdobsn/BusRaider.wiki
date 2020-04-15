@@ -12,7 +12,7 @@ In either case you should see the Web UI which should look something like this:
 The main sections of this UI are as follows:  
 * Select target machine
   * The drop-down list enables selection of the target machine
-  * The gear-icon is for settings specific to that machine - such as 6850 emulation, memory layout, etc
+  * The gear-icon is for settings specific to that machine - such as 6850 emulation, memory layout, etc - see the Machine Options section
   * The reset button, as might be expected, resets the Z80
   * Clear target buffer, program from buffer and program and execute all relate to the ability of the BusRaider to build up an memory image (from multiple downloaded files) in a "buffer" and then program the Z80s memory all at once using that image
   * Show Terminal is used to display the serial output of machines which support serial communications and, in that case, mirrors the display on the HDMI target area
