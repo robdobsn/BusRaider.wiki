@@ -4,7 +4,6 @@
 [The BusRaider discussion forum](https://discourse.robdobson.com/) is a great place to share problems and ideas and just chat about experiences with BusRaider.  
 * [Product Description](BusRaider-Overview)  
 * [Prerequisites](BusRaider-Prerequisites)  
-* [How it Works](BusRaider-How-It-Works)
 ### Building and Testing BusRaider
 * [Building BusRaider](Building-BusRaider)  
 * [Testing BusRaider](Testing-BusRaider)  
@@ -30,3 +29,5 @@
 ### Ensuring BusRaider Firmware is Up-To-Date
 * [Updating the Pi Firmware](Updating-the-Pi-Firmware)  
 * [Updating the ESP32 Firmware](Updating-the-ESP32-Firmware)  
+### How BusRaider Works
+* [How it Works](BusRaider-How-It-Works)
