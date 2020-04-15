@@ -1,7 +1,7 @@
 The BusRaider is designed to plug into an RC2014 (PRO) Retro-Computer (https://rc2014.co.uk/) and
 works with the following:
 # Backplanes
-• [Steve Cousins RC2014 Modular Backplane(s)](https://www.tindie.com/products/tindiescx/modularbackplane-boards-for-rc2014/) **RECOMMENDED** These are the preferred option because they have an
+• [Steve Cousins RC2014 Modular Backplane(s)](https://www.tindie.com/products/tindiescx/modularbackplane-boards-for-rc2014/) **RECOMMENDED** - these are the preferred option because they have an
 extension slot which enables the bus to be expanded.  
 • [RC2014 original backplane pro](https://rc2014.co.uk/modules/backplane-pro/)  
 If you are not using a conventional backplane then the BusRaider will require the following pins of the bus are connected to ensure proper operation:
