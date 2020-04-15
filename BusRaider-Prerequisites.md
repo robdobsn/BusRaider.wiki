@@ -16,6 +16,7 @@ If you are not using a conventional backplane then the BusRaider will require th
 too)  
 # Memory boards
 • [1MB Linear/Paged RAM/ROM](https://www.tindie.com/products/robdobson/1mb-linearpaged-ramrom-kit-for-rc2014/) **RECOMMENDED**. This board can be used to run Wayne Warthen’s RomWBW with RAM or ROM in the lower 512K. It is also fine to use to run as a linear board as the electronics allows switching into and out of page mode when the board mode jumper is in the LINEAR position. If using this board (or any that supports the PAGE line) then make sure you install the PAGE jumper on the BusRaider. Design files here: https://easyeda.com/robdobsn/1m-linear-paged-ram-rom-v3-0
+
 • [64K RAM module for RC2014](https://www.tindie.com/products/semachthemonkey/64k-ram-module-forrc2014-z80-homebrew-computer) Note that this board does not support paging, so it does not work for single-step debugging or tracing.  
 • [512K RAM/ROM ](https://www.tindie.com/products/semachthemonkey/512k-rom-512k-ram-romwbwmodule-for-rc2014/) This board does not support paging, so it does not work for single-step debugging or tracing.  
 # USB Keyboard (connect to Pi Zero USB - not PWR)
