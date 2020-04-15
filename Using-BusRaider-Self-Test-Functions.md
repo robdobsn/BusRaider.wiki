@@ -25,7 +25,7 @@ But you will be notified at this point if there is a problem with the BUSACK lin
 
 ![BUSACK Reads Low](https://github.com/robdobsn/PiBusRaider/blob/master/Blog/V2.0.35%20Immediate%20Mode%20Board%20Test%20BUSACK%20Held%20Low.JPG)  
 
-So if you see the failure message now is the time to re-inspect the board and check around Q4 (V2.1) and Q5 (earlier versions) on the PCB for shorts. If you have a multi-meter then test for continuity between the middle pin of the transistor (FET Q4 or Q5) and the bus pin marked BUSACK on the backplane, then check there is no short to other pins on the FET.
+So if you see the failure message now is the time to re-inspect the board and check around Q4 (V2.2+) and Q5 (earlier versions) on the PCB for shorts. If you have a multi-meter then test for continuity between the middle pin of the transistor (FET Q4 or Q5) and the bus pin marked BUSACK on the backplane, then check there is no short to other pins on the FET.
 
 ### Testing BUSACK isn't held high
 Next we test the same line to make sure it isn't held high. But this time we need the help of a jumper wire which should be placed as shown below:  
@@ -40,7 +40,7 @@ But if there is a problem you will see something like this:
 
 ![BUSACK Reads High](https://github.com/robdobsn/PiBusRaider/blob/master/Blog/V2.0.35%20Immediate%20Mode%20Board%20Test%20BUSACK%20Held%20High.JPG)  
 
-Check around Q4 (V2.1) and Q5 (earlier versions) for shorts. If you have a multi-meter then test for continuity between the middle pin of the transistor (FET Q4 or Q5) and the bus pin marked BUSACK on the backplane, then check there is no short to other pins on the FET.
+Check around Q4 (V2.2+) and Q5 (earlier versions) for shorts. If you have a multi-meter then test for continuity between the middle pin of the transistor (FET Q4 or Q5) and the bus pin marked BUSACK on the backplane, then check there is no short to other pins on the FET.
 
 ### Testing RESET and other pins on the bus
 
