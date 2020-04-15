@@ -28,13 +28,13 @@ As indicated in the table above, specific hardware can be turned on/off using th
 
 ### Examples
 An example for a Serial Terminal:
-[Disabling 68B50 Emulation](https://github.com/robdobsn/PiBusRaider/blob/master/Blog/BusRaiderDisable68B50Emulation.JPG)
+![Disabling 68B50 Emulation](https://github.com/robdobsn/PiBusRaider/blob/master/Blog/BusRaiderDisable68B50Emulation.JPG)
 
 A second example is for a Z80 target machine:
-[A TRS80 at Double-speed and auto-loading Level 1 ROM](https://github.com/robdobsn/PiBusRaider/blob/master/Blog/BusRaiderDoubleSpeedTRS80Level1Rom.JPG)
+![A TRS80 at Double-speed and auto-loading Level 1 ROM](https://github.com/robdobsn/PiBusRaider/blob/master/Blog/BusRaiderDoubleSpeedTRS80Level1Rom.JPG)
 
 Finally an example of the default settings for 1MB Linear/Paged RAM/ROM board:
-[Default options for 1MB Linear/Paged RAM/ROM](https://github.com/robdobsn/PiBusRaider/blob/master/Blog/BusRaiderOptsRAMROM.JPG)
+![Default options for 1MB Linear/Paged RAM/ROM](https://github.com/robdobsn/PiBusRaider/blob/master/Blog/BusRaiderOptsRAMROM.JPG)
 
 ## Further Notes
 
