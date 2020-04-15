@@ -3,7 +3,7 @@ BusRaider supports an Immediate Mode which uses the HDMI-connected display and U
 > * The BusRaider will also need to be inserted into an empty Backplane PRO (or equivalent) with no other cards inserted in the backplane.
 The Immediate mode supports setting the WiFi settings but here we're going to use it to test the BusRaider hardware following a build.
 ### Entering Immediate Mode
-Pressing F2 on your USB keyboard will put the BusRaider HDMI display into Immediate Mode. If you don't see the display below then check your USB keyboard is compatible - unfortunately only a small number of keyboards work with the Pi Bare Metal USPI drivers.
+Pressing F2 on your USB keyboard will put the BusRaider HDMI display into Immediate Mode. If you don't see the display below (actually with an extra "Bit test" option) then check your USB keyboard is compatible - unfortunately only a small number of keyboards work with the Pi Bare Metal USPI drivers.
 ![Immediate Mode](https://github.com/robdobsn/PiBusRaider/blob/master/Blog/V2.0.35%20Immediate%20Mode.JPG)
 ### Starting the test
 Press t and then enter to start the board test.
