@@ -1,38 +1,32 @@
-Machine options can be set through the Web UI. Next to the drop-down list for machines in the Web UI is a settings button (gear wheel). Pressing this button enters an editor in which JSON can be entered. If you are not familiar with JSON (Javascript Object Notation) then this Wikipedia article is a good place to start https://en.wikipedia.org/wiki/JSON 
+Machine options can be set through the Web UI. Next to the drop-down list for machines in the Web UI is a settings button (gear wheel). Pressing this button enters an editor in which JSON can be entered. If you are not familiar with JSON (Javascript Object Notation) then this Wikipedia article is a good place to start https://en.wikipedia.org/wiki/JSON
+
+When a machine is selected (via the drop-down list) these settings will automatically be applied. 
 
 Top-level options available are as follows:
 
-| json-name     | json-value    | default  | description  |
+| json-name     | json-value/example    | default  | description  |
 | ------------- |:-------------:| -----:|-----:|
-| emulate6850   | 0 or 1        | 1     |   particularly useful for Serial Terminal machines. By default 68B50 emulation is turned on for Serial Terminal machines. This option allows that emulation to be turned off - for instance if these ports are being used by other hardware including a real 68B50. When emulate6850 is turned on (the default) the BusRaider monitors the IO accesses of the Z80 to IO where the RC2014’s 68B50 hardware is found and performs the functions of the UART – thus removing the need to actually have the UART in place. The line: "emulate6850": 0 in the JSON file disables this emulation.  |
-| col 2 is      | centered      |   $12 |
-| zebra stripes | are neat      |    $1 |
+| name | name-of-machine | name-of-machine | should always match the name of the machine in the drop-down list |
+| emulate6850   | 0 or 1        | 1     |  turn on (1) or off (0) 68B50 emulation - see notes below for more details |
+| clockHz     | 1000000 | default-machine-speed | sets the Z80 clock speed (can be changed in the UI) |
+| load  | a-file-name | "" | allows a file to be specified which will be loaded when the machine starts/changes |
+| keyboardType | "US", "UK", "FR", "DE", "IT", "ES"  | "UK" | Sets the keyboard mapping used for Serial Terminal machines - other machines use different keyboard mappings |
+| hw | json-list-of-hardware  | [] | allows specific hardware to be configured, e.g. the 1MB Linear/Paged RAM/ROM card which is described below |
 
 
-Firstly, here’s an example for a Serial Terminal:
 
-The "name" should always match the name of the machine in the drop-down list – hopefully the code I’ve inserted should ensure this is always the case but it is best not to change it as things could become confused. Options include:
-
-* "emulate6850" is particularly useful for Serial Terminal machines. By default 68B50 emulation is turned on for Serial Terminal machines. This option allows that emulation to be turned off - for instance if these ports are being used by other hardware including a real 68B50. When emulate6850 is turned on (the default) the BusRaider monitors the IO accesses of the Z80 to IO where the RC2014’s 68B50 hardware is found and performs the functions of the UART – thus removing the need to actually have the UART in place. The line: "emulate6850": 0 in the JSON file disables this emulation.
-
-* The "hw" section is used to support configuration of physical hardware such as how paged RAM boards could be
-handled. The following example 
-
-| Tables        | Are           | Cool  |
-| ------------- |:-------------:| -----:|
-| col 3 is      | right-aligned | $1600 |
-| col 2 is      | centered      |   $12 |
-| zebra stripes | are neat      |    $1 |
+#Examples
+An example for a Serial Terminal:
+[Disabling 68B50 Emulation](https://github.com/robdobsn/PiBusRaider/blob/master/Blog/BusRaiderDisable68B50Emulation.JPG)
 
 A second example is for a Z80 target machine:
+[A TRS80 at Double-speed and auto-loading Level 1 ROM](https://github.com/robdobsn/PiBusRaider/blob/master/Blog/BusRaiderDoubleSpeedTRS80Level1Rom.JPG)
 
-* "clockHz" can be set on any machine (including Serial Terminal) and controls the initial clock speed generated
-* "load" allows a file to be specified which will be loaded on startup.
+Finally an example of the default settings for 1MB Linear/Paged RAM/ROM board:
+[Default options for 1MB Linear/Paged RAM/ROM](https://github.com/robdobsn/PiBusRaider/blob/master/Blog/BusRaiderOptsRAMROM.JPG)
 
-Other options include:
+Further Notes:
 
-* keyboardType - can be set to one of "US", "UK", "FR", "DE", "IT", "ES"
+- "emulate6850" is particularly useful for Serial Terminal machines. It and allows 68B50 emulation to be turned off - for instance if these ports are being used by other hardware including a real 68B50. When emulate6850 is turned on (the default) the BusRaider monitors the IO accesses of the Z80 to IO where the RC2014’s 68B50 hardware is found and performs the functions of the UART – thus removing the need to actually have the UART in place. The line: "emulate6850": 0 in the JSON file disables this emulation. 
+- From an implementation perspective you may want to know that these settings are stored in hidden files (one per machine) on the file system of the ESP32.
 
-When a machine is selected these settings will automatically be applied.
-
-From an implementation perspective you may want to know that these settings are stored in hidden files (one per machine) on the file system of the ESP32.
