@@ -6,6 +6,8 @@ To get the machine working properly you will need to run a TRS80 ROM - I found o
 
 ![Level1 ROM](https://github.com/robdobsn/PiBusRaider/blob/master/Blog/V2.0.35%20TRS80%20Level%201%20Ready.jpg)
 
+To find more software I've found the [TRS80 Software Archive](http://www.trs-80.com/wordpress/archive-search/) to be very helpful.
+
 One game that I enjoy playing is Galaxy Invasion. The file I used for this is called galinv1d.cmd and can also be stored on the file storage. Running this you should see:
 
 ![Galaxy](https://github.com/robdobsn/PiBusRaider/blob/master/Blog/V2.0.35%20TRS80%20Galaxy%20Invasion.jpg)
