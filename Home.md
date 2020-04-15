@@ -34,4 +34,5 @@
 ### How BusRaider Works
 * [How it Works](BusRaider-How-It-Works)
 * [BUSRQ/BUSACK](Busrq-Busack)
+* [Opcode Injection](Opcode-Injection)
 * [Direct Bus Control](Direct-Bus-Control)
