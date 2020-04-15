@@ -5,7 +5,7 @@ When a machine is selected (via the drop-down list) these settings will automati
 Top-level options available are as follows:
 
 | json-name     | json-value/example    | default  | description  |
-| ------------- |:-------------:| -----:|-----:|
+| ------------- |:-------------|:-----|:-----|
 | name | name-of-machine | name-of-machine | should always match the name of the machine in the drop-down list |
 | emulate6850   | 0 or 1        | 1     |  turn on (1) or off (0) 68B50 emulation - see notes below for more details |
 | clockHz     | 1000000 | default-machine-speed | sets the Z80 clock speed (can be changed in the UI) |
@@ -13,7 +13,19 @@ Top-level options available are as follows:
 | keyboardType | "US", "UK", "FR", "DE", "IT", "ES"  | "UK" | Sets the keyboard mapping used for Serial Terminal machines - other machines use different keyboard mappings |
 | hw | json-list-of-hardware  | [] | allows specific hardware to be configured, e.g. the 1MB Linear/Paged RAM/ROM card which is described below |
 
+#Hardware Options
 
+As indicated in the table above, specific hardware can be turned on/off using the "hw" settings list. Note that the settings in the table below are entries in a JSON object {} which needs to be in the "hw":[] list - see the example below.
+
+| json-name     | json-value/example    | default  | description  |
+| ------------- |:-------------|:-----|:-----|
+| name | RAMROM | "" | name of the hardware to be configured |
+| enable | 0 or 1 | 1 | 1 = enable the hardware |
+| pageOut | "" or "busPAGE" | "busPAGE" | busPAGE indicates the bus line PAGE can be used to disable this board’s memory |
+| bankHw | "PAGED" or "LINEAR" | "LINEAR" | PAGED indicates that the paging (bank) registers (74x670) should be used. LINEAR indicates bus address lines A16..A19 should be used for memory addressing. |
+| memSizeK | 64, 128, 256, 512, 1024 | 1024 | Size of RAM board. This is currently used for target memory tracking and there is no real reason for setting below 1024 at present. |
+| memOpt | "" or "STAYBANKED" or "EMULATELINEAR" | "STAYBANKED"| STAYBANKED indicates that the memory card should be left in Paged mode even though the jumper is set to Linear. This allows software selection of the memory mode which can be useful for switching between software that expects paged/banked memory like RomWBW and software expecting linear memory.
+EMULATELINEAR fills the banked/paged memory card's registers (74x670) with sequential pages (ad enables register output) so that the memory works with programs expecting a linear 64K address space. |
 
 #Examples
 An example for a Serial Terminal:
