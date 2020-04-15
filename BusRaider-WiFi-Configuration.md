@@ -5,13 +5,19 @@ At this point the status display on the HDMI monitor might look like this:
 
 The next thing to do is to get the BusRaider onto your WiFi network and there are two ways to do this:  
 * The simplest is to use a USB keyboard and HDMI display connected to the Raspberry Pi Zero. 
-* Another method is to plug a micro USB cable into the ESP32 micro USB connector and then use a terminal program like TeraTerm or Screen (with 152000, N, 8, 1 serial settings)
+* Another method is to plug a micro USB cable into the ESP32 micro USB connector and then use a serial terminal emulator
 
 # Setting WiFi Using Immediate Mode
 
 If you are using the USB keyboard on the Pi then press F2 to enter “Immediate Mode”. You should see confirmation on the HDMI display.
 
 ![BusRaider Initial Status Display (on HDMI monitor)](https://github.com/robdobsn/PiBusRaider/blob/master/Blog/V2.0.35%20Status%20Immediate%20Mode%20for%20WiFi%20Setup.JPG)
+
+# Setting WiFi using a Terminal Emulator
+
+On windows there are a variety of serial terminal emulators and I would recommend TeraTerm but many others will work fin. For linux/mac the screen utility can be used.
+
+The serial settings to use are 152000, N, 8, 1
 
 # Common to Both Methods
 
