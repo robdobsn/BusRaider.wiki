@@ -1,0 +1,5 @@
+When the BusRaider wants access to the target computer’s memory it asserts the BUSRQ line and waits for a BUSACK in response. In the example below, which is a read of video RAM.
+
+![BUSRQ and BUSACK](https://github.com/robdobsn/PiBusRaider/blob/master/Blog/BusrqBusAck1.png)
+
+We can see that the BUSRQ line is asserted by the BusRaider and shortly afterwards the Z80 responds with BUSACK to signal that the BusRaider has control of the bus. The BusRaider then accesses the graphics memory (you can see the MREQ and RD lines are the only ones active during this period) and the fact that the D0-D7 lines are generally 0 during this time indicates that the screen is partly blank. This is actually from a TRS80 emulation while the Galaxy Invasion program is running. Also, the video memory grab takes around 720uS in this case (of a 30Hz or 33ms refresh period) so is slowing the Z80 down by around 2.5%. For machines like the Spectrum which have larger display memory areas the effect is more significant.
