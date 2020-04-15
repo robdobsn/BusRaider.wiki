@@ -8,7 +8,8 @@
 * [Getting Started](BusRaider-Getting-Started)
 * [Getting the BusRaider on your WiFi](BusRaider-WiFi-Configuration)
 * [The BusRaider Web UI](BusRaider-Web-UI)
-* [Selecting a Target Machine and Machine Options](BusRaider-Target-Machine-And-Options)
+* [Selecting a Target Machine](BusRaider-Target-Machine)
+* [Machine Options](Machine-Options)
 # Building and Testing BusRaider
 * [Building BusRaider](Building-BusRaider)  
 * [Testing BusRaider](Testing-BusRaider)  
