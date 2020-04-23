@@ -19,7 +19,7 @@ First connect at micro-USB cable to the ESP32 and to your computer. Then run a s
 
 On windows there are a variety of serial terminal emulators and I would recommend TeraTerm but many others will work fin. For linux/mac the screen utility can be used.
 
-The serial settings to use are 152000, N, 8, 1
+The serial settings to use are 115200, N, 8, 1
 
 # Common to Both Methods
 
