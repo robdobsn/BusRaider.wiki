@@ -9,8 +9,7 @@
 | filelist | GET | List the files and get file system info on a file system. Parameter can be blank (use default), SPIFFS or SD | filelist/spiffs |{"req": "filelist", "rslt": "ok", "fsName": "spiffs", "fsBase": "/spiffs", "diskSize": 1013036.00, "diskUsed": 0.00, "folder": "/spiffs/", "files": []} |
 | fileread | GET | Read a text file from file system (text only) | fileread/home.css | … the text content of the file … |
 | filedelete | GET | Delete a file from file system | filedelete/test.txt | {"req":"filedelete/test.txt","rslt":"ok"} OR {"req":"filedelete/test.txt","rslt":"fail"} |
-| uploadtofileman | POST | Upload a file to the file system | Note: this API endpoint is only directly usable from HTTP |
-Uses the regular HTTP file upload protocol |
+| uploadtofileman | POST | Upload a file to the file system | Note: this API endpoint is only directly usable from HTTP. Uses the regular HTTP file upload protocol |
 | espFirmwareUpdate | POST | Firmware update the ESP32 | Note: see example scripts in the GitHub repo | |
 | targetcmd | GET | Run a command on the Pi related to the target hardware | targetcmd | targetcmd/cleartarget OR targetcmd/programtarget OR targetcmd/programandreset OR targetcmd/resettarget | {"rslt":"ok"} |
 | sendfiletotargetbuffer | GET | Send a file from the file system to the target buffer | sendfiletotargetbuffer | {"rslt":"ok"} |
