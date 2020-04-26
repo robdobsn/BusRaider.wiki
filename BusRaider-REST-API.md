@@ -11,7 +11,7 @@
 | filedelete | GET | Delete a file from file system | filedelete/test.txt | {"req":"filedelete/test.txt","rslt":"ok"} OR {"req":"filedelete/test.txt","rslt":"fail"} |
 | uploadtofileman | POST | Upload a file to the file system | Note: this API endpoint is only directly usable from HTTP. Uses the regular HTTP file upload protocol |
 | espFirmwareUpdate | POST | Firmware update the ESP32 | Note: see example scripts in the GitHub repo | |
-| targetcmd | GET | Run a command on the Pi related to the target hardware | targetcmd | targetcmd/cleartarget OR targetcmd/programtarget OR targetcmd/programandreset OR targetcmd/resettarget | {"rslt":"ok"} |
+| targetcmd | GET | Run a command on the Pi related to the target hardware | targetcmd/cleartarget OR targetcmd/programtarget OR targetcmd/programandreset OR targetcmd/resettarget | {"rslt":"ok"} |
 | sendfiletotargetbuffer | GET | Send a file from the file system to the target buffer | sendfiletotargetbuffer | {"rslt":"ok"} |
 | appendfiletotargetbuffer| GET | Append a file from the file system to the target buffer | appendfiletotargetbuffer | {"rslt":"ok"} |
 | runfileontarget | GET | Run a file from the file system directly on the target | runfileontarget | {"rslt":"ok"} |
