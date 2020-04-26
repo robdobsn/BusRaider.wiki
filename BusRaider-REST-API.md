@@ -12,8 +12,8 @@
 | uploadtofileman | POST | Upload a file to the file system | Note: this API endpoint is only directly usable from HTTP. Uses the regular HTTP file upload protocol |
 | espFirmwareUpdate | POST | Firmware update the ESP32 | Note: see example scripts in the GitHub repo | |
 | targetcmd | GET | Run a command on the Pi related to the target hardware | targetcmd/cleartarget OR targetcmd/programtarget OR targetcmd/programandreset OR targetcmd/resettarget | {"rslt":"ok"} |
-| sendfiletotargetbuffer | GET | Send a file from the file system to the target buffer. Parameters using REST syntax: baseaddr=xxxx | sendfiletotargetbuffer | {"rslt":"ok"} |
-| appendfiletotargetbuffer| GET | Append a file from the file system to the target buffer. Parameters using REST syntax: baseaddr=xxxx | appendfiletotargetbuffer | {"rslt":"ok"} |
+| sendfiletotargetbuffer | GET | Send a file from the file system to the target buffer. Parameters using REST syntax: basAaddr=xxxx | sendfiletotargetbuffer | {"rslt":"ok"} |
+| appendfiletotargetbuffer| GET | Append a file from the file system to the target buffer. Parameters using REST syntax: baseAddr=xxxx | appendfiletotargetbuffer | {"rslt":"ok"} |
 | runfileontarget | GET | Run a file from the file system directly on the target | runfileontarget | {"rslt":"ok"} |
 | uploadpisw | POST | Upload software for the Pi | Uses HTTP file transfer protocol | | 
 | uploadappend | POST | Upload file and append to target buffer | Uses HTTP file transfer protocol | | 
