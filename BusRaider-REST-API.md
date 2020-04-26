@@ -1,14 +1,14 @@
 | Partial URL | Verb | Description | e.g. request | e.g. response |
 | ----------- | ---- | -------------------------- | -------- | --------- |
 | v | GET | Get the system name and version of RIC | v | {"sysType": "BusRaiderESP32", "version": "2.0.040"} |
-| w/<ssid>/<password> OR w/<ssid>/<password>/<hostname> | GET | Specify WiFi credentials. On networks supporting mDNS defining the hostname can allow some browsers (for instance Chrome) to access by name. | w/ssid/pw/br|{"rslt":"ok"} |
+| w/ssid/pw OR w/ssid/pw/hostname | GET | Specify WiFi credentials. On networks supporting mDNS defining the hostname can allow some browsers (for instance Chrome) to access by name. | w/ssid/pw/br|{"rslt":"ok"} |
 | wc | GET | Clear WiFi credentials | wc | {"rslt":"ok"} |
 | reset | GET | Schedule a reset of the ESP32 in around 1 second | reset | {"rslt":"ok"} |
 | ntp | GET | Setup Network Time Service. Example gmo is GMT offset, dst is Daylight Savings Time (0/1), s1, s2 and s3 are names of ntp servers | ntp/gmo/dst/s1/s2/s3 | {"rslt":"ok"} |
 | reformatfs | GET | Reformat file system can be SPIFFS or SD | reformatfs/spiffs | {"rslt":"ok"} |
 | filelist | GET | List the files and get file system info on a file system. Parameter can be blank (use default), SPIFFS or SD | filelist/spiffs |{"req": "filelist", "rslt": "ok", "fsName": "spiffs", "fsBase": "/spiffs", "diskSize": 1013036.00, "diskUsed": 0.00, "folder": "/spiffs/", "files": []} |
-| fileread/<fileName> | GET | Read a text file from file system (text only) | fileread/home.css | … the text content of the file … |
-| filedelete/<fileName> | GET | Delete a file from file system | filedelete/test.txt | {"req":"filedelete/test.txt","rslt":"ok"} OR {"req":"filedelete/test.txt","rslt":"fail"} |
+| fileread/fileName | GET | Read a text file from file system (text only) | fileread/home.css | … the text content of the file … |
+| filedelete/fileName | GET | Delete a file from file system | filedelete/test.txt | {"req":"filedelete/test.txt","rslt":"ok"} OR {"req":"filedelete/test.txt","rslt":"fail"} |
 | uploadtofileman | POST | Upload a file to the file system | Note: this API endpoint is only directly usable from HTTP |
 Uses the regular HTTP file upload protocol |
 | espFirmwareUpdate | POST | Firmware update the ESP32 | Note: see example scripts in the GitHub repo | |
