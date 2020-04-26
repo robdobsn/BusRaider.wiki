@@ -25,6 +25,8 @@
 * [Demo Mode Setup](Demo-Mode-Setup)
 ### Debugging Features
 * [Debugging a Program](Debugging-a-Program)
+### BusRaider APIs
+* [BusRaider REST API](BusRaider-REST-API)
 ### Additional Hardware Notes
 * [Z180 Support](Z180-Support)
 * [64K Memory Board Modification for PAGE](64K-Memory-Modification)
