@@ -20,7 +20,7 @@
 | uploadappend | POST | Upload file and append to target buffer | Uses HTTP file transfer protocol | | 
 | uploadandrun | POST | Upload file and run directly on target | Uses HTTP file transfer protocol | | 
 | querystatus| GET | Query status of system | querystatus | {"cmdName": "getStatusResp", "machineList": ["Serial Terminal ANSI", "Serial Terminal H19", "TRS80" ,"Rob's Z80", "ZX Spectrum"], "machineCur":"Serial Terminal ANSI", "clockHz": "7373000", "msgIdx": 0, "dataLen": 0} | 
-| querycurmc | GET | Query current machine | querycurmc | {"name":"Serial Terminal ANSI","hw":[{"name": "RAMROM", "enable": 1, "pageOut": "busPAGE", "bankHw": "LINEAR", "memSizeK": 1024, "memOpt": "STAYBANKED", "flashProtect": 1}]} |
+| querycurmc | GET | Query current machine | querycurmc | {"name":"Serial Terminal ANSI","hw":[{"name": "RAMROM", "enable": 1, "pageOut": "busPAGE", "bankHw": "LINEAR", "memSizeK": 1024, "memOpt": "STAYBANKED"}]} |
 | setmcjson | POST | Set machine options. JSON POST data format is the same as returned by querycurmc | setmcjson | {"rslt":"ok"} |
 | queryesphealth | GET | Get health information from ESP32 | queryesphealth | "espHealth":{"wifiIP": "192.168.86.57", "wifiConn": "C", "ssid": "rdint01", "MAC": "80:7d:3a:f8:6:54", "RSSI": -60, "espV": "2.0.040", "espHWV": "22"} | 
 | sendkey | GET | Send a keyboard key to target. Values are integers that would be received from a USB keyboard. | sendkey/kc/usbc/modc | |
