@@ -5,7 +5,7 @@
 * [Product Description](BusRaider-Overview)  
 * [Prerequisites](BusRaider-Prerequisites)  
 ### Building and Testing BusRaider
-* [Building BusRaider](Building-BusRaider)  
+* [Building BusRaider Hardware](Building-BusRaider)  
 * [Testing BusRaider](Testing-BusRaider)  
 * [Diagnostic Messages](Diagnostic-Messages)
 ### Getting Started
