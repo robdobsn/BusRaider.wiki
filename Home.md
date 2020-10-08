@@ -38,3 +38,6 @@
 * [BUSRQ/BUSACK](Busrq-Busack)
 * [Opcode Injection](Opcode-Injection)
 * [Direct Bus Control](Direct-Bus-Control)
+### Rebuilding and Programming the BusRaider Pi and ESP32 Modules
+* [Rebuilding Pi Firmware](Rebuilding-Pi-Firmware)
+* [Rebuilding ESP32 Firmware](Rebuilding-ESP32-Firmware)
