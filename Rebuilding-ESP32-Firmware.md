@@ -55,10 +55,12 @@ cd ~/esp/esp-idf
 
 ## Using ESP IDF to Build the Firmware
 
+The following assumes that you are using WSL2 and that the Windows COM port that the ESP32 module is connected to (you must plug in a micro-USB cable to the module) is COM5.
+
 ```
 cd PROJECT_ROOT_FOLDER 
 chmod +x ./build-flash-monitor.sh
-./build-flash-monitor
+./build-flash-monitor COM5
 ```
 
 And also note that if you did the cloning from GitHub or editing in a Windows command prompt or VSCode local (as opposed to remote using WSL2) then the line-endings of files are most-probably going to be Windows style – CRLF and these will need changing (in VSCode this can be done by opening the file and clicking CRLF in the bottom bar of the editor window – then changing to LF and saving).
