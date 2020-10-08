@@ -16,14 +16,17 @@ The first step is to ensure you have the build tools required. These can be inst
 Next ensure that the submodules of the git repository are updated:
 
 `cd PROJECT_ROOT_FOLDER/PiSw2
+
 git submodule init
-git submodule update
-`
+
+git submodule update`
 
 There is a shell script called build-flash-run.sh in the PiSw2 folder. We will use this to build the firmware:
 
 `chmod +x ./build-flash-run.sh
+
 chmod +x ./src/makeall
+
 ./build-flash-run.sh`
 
 This should complete the build of the firmware.
