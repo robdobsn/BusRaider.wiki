@@ -1,8 +1,6 @@
-These instructions are for the BusRaider code that resides in the following folders:
+These instructions are for rebuilding the BusRaider Raspberry Pi code that resides in the following folder:
 * PiSw2
-* EspSw2
-These are the latest versions of the BusRaider firmware for the Pi and ESP32 modules respectively.
-# PiSw2
+
 The Pi software is build using a bare-metal Raspberry Pi library called [Circle](https://github.com/rsta2/circle).
 
 To build the Pi firmware a linux computer (instructions are for Ubuntu) or a [Windows computer running WSL2](https://docs.microsoft.com/en-us/windows/wsl/install-win10) (again with Ubuntu) is recommended.
