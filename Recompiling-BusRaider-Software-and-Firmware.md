@@ -27,3 +27,7 @@ chmod +x ./src/makeall
 ./build-flash-run.sh`
 
 This should complete the build of the firmware.
+
+If you provide an argument for the ./build-flash-run.sh script in the form of an IP address then the script will attempt to upload the new firmware to the Raspberry Pi over WiFi at that IP address, eg the following will attempt to upload to a BusRaider at 192.168.1.10:
+
+`./build-flash-run.sh 192.168.1.10`
