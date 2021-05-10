@@ -4,7 +4,7 @@ These instructions are for rebuilding the BusRaider Raspberry Pi code that resid
 To build the Pi firmware a linux computer (instructions are for Ubuntu) or a [Windows computer running WSL2](https://docs.microsoft.com/en-us/windows/wsl/install-win10) (again with Ubuntu) is recommended.
 
 ```
-git clone https://github.com/robdobsn/BusRaider.git
+git clone --recurse-submodules https://github.com/robdobsn/BusRaider.git
 ```
 
 It is assumed that you have cloned the BusRaider repository to a folder on your computer (if using WSL2 then it is sensible to use a folder on the linux file system - e.g. ~/BusRaider) and this will be referred to as the PROJECT_ROOT_FOLDER below.
