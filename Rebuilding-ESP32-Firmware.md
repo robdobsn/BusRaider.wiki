@@ -17,15 +17,11 @@ The ESP32 firmware is contained in the folder EspSw/BusRaiderESP32 in the GitHub
 - [The Git program](https://git-scm.com/)
 
 To build the firmware:
+- Connect the ESP32 board (blue board) with a Micro-USB cable to your computer - it should appear as a serial port and this will be automatically found by PlatformIO if it is the only serial port connected (if it isn't the only serial port then find the serial port name - using device manager on windows or ls /dev/tty* on linux - then uncomment the line upload_port = xxx in the platformio.ini file and add your serial port in the place of xxx)
 - Open the folder EspSw/BusRaiderEsp32 in Visual Studio Code (the PlatformIO home page will probably launch). You should see folders lib and src and the file main.cpp in the project explorer panel. If you don’t you have probably opened a folder one up or down in the tree.
-- Click the tick icon in the bottom-left toolbar.
+- Click the forward-arrow in the bottom-left toolbar of VS Code (there should be a tick-mark to the left of this icon).
 
-This should build the BusRaiderESP32 project and you should see something like this in VSCode.
-
-
-Rebuilding the ESP32 Firmware requires the ESP-IDF from Espressif and the following explains how to do this for linux or WSL2.
-
-## Pre-requisites
+This should build the BusRaiderESP32 project and flash the firmware to the ESP32 and you should see something like this in VSCode.
 
 ```
 CONFIGURATION: https://docs.platformio.org/page/boards/espressif32/featheresp32.html
@@ -48,3 +44,4 @@ Advanced Memory Usage is available via "PlatformIO Home > Project Inspect"
 RAM:   [===       ]  27.9% (used 91372 bytes from 327680 bytes)
 Flash: [========= ]  93.2% (used 1336726 bytes from 1433600 bytes)
 ```
+
