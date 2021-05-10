@@ -43,7 +43,6 @@ This should complete the build of the firmware and the file kernel.img should be
 
 Now to get the new program onto the Pi:
 - Disconnect the power to the BusRaider and remove the MicroSD card from the Pi Zero (W).
-- If this is the first time you have used the SD card then please follow the instructions to get the base files onto the SD card (hint: copy the files in the bin folder to the SD card).
-- Place this MicroSD card into a reader on your computer and copy the new bin/kernel.img file over the one on the MicroSD card. 
+- Place this MicroSD card into a reader on your computer and copy the files in the bin folder over to the root of the MicroSD card. 
 - Reinsert the card and power up.
 
