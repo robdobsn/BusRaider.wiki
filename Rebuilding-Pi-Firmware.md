@@ -9,8 +9,6 @@ git clone --recurse-submodules https://github.com/robdobsn/BusRaider.git
 
 It is assumed that you have cloned the BusRaider repository to a folder on your computer (if using WSL2 then it is sensible to use a folder on the linux file system - e.g. ~/BusRaider) and this will be referred to as the PROJECT_ROOT_FOLDER below.
 
-
-
 The first step is to ensure you have the build tools required:
 
 - [The CMake build system](https://cmake.org/install/)
