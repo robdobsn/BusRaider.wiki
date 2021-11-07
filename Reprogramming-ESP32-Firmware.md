@@ -1,0 +1,2 @@
+The simplest way to reprogram the ESP32 module is to go to the following URL with a recent Chrome or Edge browser https://robdobsn.github.io/BusRaider/
+There are a number of ways to reprogram the ESP32 firmware and others are mentioned in 
